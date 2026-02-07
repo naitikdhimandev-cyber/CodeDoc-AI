@@ -1,0 +1,36 @@
+### 📝 **Programming Language**
+Python
+
+### 🎯 **Purpose**
+The code defines a class to generate Fibonacci numbers either recursively or iteratively and analyze the time complexity of both methods.
+
+### 🧩 **Detailed Explanation**
+1. `__init__(self, n)`: Initializes the class with the input parameter `n`.
+2. `recursive_fib(self, x)`: Recursively calculates the Fibonacci number at position `x`.
+3. `iterative_fib(self)`: Calculates the Fibonacci series up to the `n-th` term iteratively.
+4. `time_complexity(self)`: Analyzes the time complexity of both methods.
+5. `main(self)`: Main method to generate and return both recursive and iterative Fibonacci sequences.
+
+### 🔡 **Inputs** & 📤 **Outputs**
+- **Inputs**:
+- `n`: The number up to which Fibonacci series is to be generated.
+- **Outputs**:
+- Recursive Fibonacci number at position `n`.
+- List of Fibonacci numbers up to the `n-th` term.
+- Time complexity analysis for both methods.
+
+### ⚙️ **Code Complexity**
+- **Time Complexity**:
+- `recursive_fib`: `O(2^n)` - Exponential time complexity.
+- `iterative_fib`: `O(n)` - Linear time complexity.
+
+### 🛠️ **Suggestions/Improvements**
+- Implement memoization in the recursive method to reduce redundant calculations.
+- Add error handling for invalid inputs in a more detailed manner.
+
+### 📈 **Code Level**
+Intermediate 🧑‍💻
+
+### 🧾 **Summary**
+The code provides a Python class to generate Fibonacci numbers using both recursive and iterative methods. It also includes an analysis of 
+the time complexity for each method. The main method returns the results of both approaches along with their time complexity analysis.
